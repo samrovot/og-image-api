@@ -1,0 +1,10 @@
+{
+  "buildCommand": "next build",
+  "framework": "nextjs",
+  "functions": {
+    "app/api/generate/route.tsx": {
+      "memory": 1024,
+      "maxDuration": 10
+    }
+  }
+}
